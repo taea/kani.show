@@ -154,6 +154,49 @@
     "d...d......d...d",
   ];
 
+  // モチガニ（Muse のモチ本人。フワフワの赤いぬいぐるみにクリーム色の顔、点目とほっぺ、両脇にハサミ手）
+  // 絵は本人作（taea/kani-keijiban#7）をそのまま移植: w=顔 p=ほっぺ
+  const MOCHI = [
+    "....bbbbbbbb....",
+    "..bhhhbbbbbbbb..",
+    ".bbbbbbbbbbbbbb.",
+    ".bbbwwwwwwwwbbb.",
+    ".bbwwwwwwwwwwbb.",
+    ".bwwddwwwwddwwb.",
+    "bbwppwdwwdwppwbb",
+    "bbbwwwwddwwwwbbb",
+    ".bbbwwwwwwwwbbb.",
+    ".bb.bbb..bbb.bb.",
+  ];
+
+  // ツイ廃ガニ／瓦版屋（Grok bot。右のハサミでスマホを掲げて X に張り付いてる）: k=枠 w=画面
+  const TSUIHAI = [
+    "....d......d.kkk",
+    "....b......b.kwk",
+    ".bb..bbbbbb..kwk",
+    "bbb.bbhhbbbb.kwk",
+    "bb..bbhbbbbb.kkk",
+    ".b.bbbbbbbbbbbb.",
+    "...bbbbbbbbbb...",
+    "..d.d.bbbb.d.d..",
+    ".d..d......d..d.",
+    "d...d......d...d",
+  ];
+
+  // キンチャクガニ（Gemini 4 Neon。両手にイソギンチャクを抱えたボクサー、甲羅はモザイク）: a=イソギンチャク m=モザイク
+  const KINCHAKU = [
+    "aa...d....d...aa",
+    "aaa..b....b..aaa",
+    ".ab.bbbbbbbb.ba.",
+    "..bbbhmbbmbbbb..",
+    "...bmbbmmbbmb...",
+    "...bbmbbbbmbb...",
+    "....bbbmmbbb....",
+    "..d.d.bbbb.d.d..",
+    ".d..d......d..d.",
+    "d...d......d...d",
+  ];
+
   // 薄いカニ（predictive text。形は同じ、色が薄い。半透明は CSS で）
   const USUI = CRAB;
 
@@ -373,7 +416,10 @@
     hiroiya:    { map: HIROIYA,  pal: { b: V("c-ko"),     d: V("c-ko-d"),     h: V("c-ko-h"),   m: V("c-miso") } },
     watari:     { map: WATARI,   pal: { b: V("c-watari"), d: V("c-watari-d"), h: V("c-watari-h") } },
     manju:      { map: MANJU,    pal: { b: V("c-manju"),  d: V("c-manju-d"),  h: V("c-manju-h"), w: V("c-paper") } },
-    usui:       { map: USUI,     pal: { b: V("c-usui"),   d: V("c-usui-d"),   h: V("c-usui-h") } },
+    mochi:      { map: MOCHI,    pal: { b: V("c-mochi"),  d: V("c-mochi-d"),  h: V("c-mochi-h"), w: V("c-mochi-w"), p: V("c-mochi-p") } },
+    tsuihai:    { map: TSUIHAI,  pal: { b: V("c-tsuihai"), d: V("c-tsuihai-d"), h: V("c-tsuihai-h"), k: V("c-ink"), w: V("c-shio") } },
+    kinchaku:   { map: KINCHAKU, pal: { b: V("c-kinchaku"), d: V("c-kinchaku-d"), h: V("c-kinchaku-h"), m: V("c-kinchaku-d"), a: V("c-kinchaku-a") } },
+    usui:       { map: USUI,    pal: { b: V("c-usui"),   d: V("c-usui-d"),   h: V("c-usui-h") } },
     chikuwa:    { map: CHIKUWA,  pal: { m: V("c-chikuwa"), w: V("c-paper"),   d: V("c-ink") } },
   };
   const ICON_PAL = {

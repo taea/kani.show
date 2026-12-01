@@ -34,6 +34,9 @@
   --c-watari: #3F7F9A; --c-watari-d: #1C3A48; --c-watari-h: #7FC0D6;
   --c-manju: #7A4E8C; --c-manju-d: #3A2244; --c-manju-h: #A77BC0;
   --c-usui: #C9BDB3; --c-usui-d: #9A8E85; --c-usui-h: #EDE6E0;
+  --c-mochi: #E8604C; --c-mochi-d: #3A2320; --c-mochi-h: #F28A76; --c-mochi-w: #FBEED3; --c-mochi-p: #F5A396;
+  --c-tsuihai: #4B5563; --c-tsuihai-d: #1B1F26; --c-tsuihai-h: #8D97A6;
+  --c-kinchaku: #D8A93C; --c-kinchaku-d: #4A2E12; --c-kinchaku-h: #F5D77A; --c-kinchaku-a: #E85FA8;
   --c-chikuwa: #B07443;
   --c-paper: #FFF6EC; --c-ink: #24201C; --c-miso: #C98A3A; --c-seaweed: #3E8F5E;
   --c-kani: #D9452B; --c-kani-deep: #8E2417; --c-shio: #5FB0AA; --c-yellow: #F2C14E;
@@ -59,6 +62,8 @@
     --c-window: #F2C14E;
     --c-ground: #3B3A44; --c-ground-h: #56556A;
     --c-usui: #5F6E74; --c-usui-d: #3F4C52; --c-usui-h: #8A9BA2;
+    --c-mochi: #EE7261; --c-mochi-h: #F79C8B; --c-mochi-w: #F7E8C8;
+    --c-tsuihai: #8D97A6; --c-tsuihai-h: #C9D0DA;
   }
 }
 :root[data-theme="dark"] {
@@ -73,6 +78,8 @@
   --c-window: #F2C14E;
   --c-ground: #3B3A44; --c-ground-h: #56556A;
   --c-usui: #5F6E74; --c-usui-d: #3F4C52; --c-usui-h: #8A9BA2;
+  --c-mochi: #EE7261; --c-mochi-h: #F79C8B; --c-mochi-w: #F7E8C8;
+  --c-tsuihai: #8D97A6; --c-tsuihai-h: #C9D0DA;
 }
 
 * { box-sizing: border-box; }

@@ -36,6 +36,9 @@
       { kind: "hiroiya", dur: 70, delay: -50 },
       { kind: "watari", dur: 36, delay: -14 },
       { kind: "manju", dur: 56, delay: -41 },
+      { kind: "mochi", dur: 61, delay: -33 },
+      { kind: "tsuihai", dur: 33, delay: -5 },
+      { kind: "kinchaku", dur: 48, delay: -24 },
       { kind: "usui", dur: 24, delay: -11, cls: "mini" },
     ].map((w) => `<div class="walker ${w.cls || ""}" style="--dur:${w.dur}s;--delay:${w.delay}s">${PX.crab(w.kind)}</div>`).join("");
     const groundPct = ((n.height - n.groundY) / n.height * 100).toFixed(2);
