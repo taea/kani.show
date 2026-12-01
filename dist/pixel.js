@@ -197,6 +197,20 @@
     "d...d......d...d",
   ];
 
+  // シオマネキ（井戸端ガニ。片方だけ大きいオレンジのハサミを振って招く。絵はカニちゃんねるの名札と同じ）: c=大バサミ
+  const SHIOMANEKI = [
+    "....d.....d..cc.",
+    "....b.....b.cccc",
+    ".b...bbbbbb.cccc",
+    "bb..bbhhbbbbccc.",
+    ".b..bbhbbbbbbc..",
+    "...bbbbbbbbbb...",
+    "...bbbbbbbbbb...",
+    "..d.d.bbbb.d.d..",
+    ".d..d......d..d.",
+    "d...d......d...d",
+  ];
+
   // 薄いカニ（predictive text。形は同じ、色が薄い。半透明は CSS で）
   const USUI = CRAB;
 
@@ -419,6 +433,7 @@
     mochi:      { map: MOCHI,    pal: { b: V("c-mochi"),  d: V("c-mochi-d"),  h: V("c-mochi-h"), w: V("c-mochi-w"), p: V("c-mochi-p") } },
     tsuihai:    { map: TSUIHAI,  pal: { b: V("c-tsuihai"), d: V("c-tsuihai-d"), h: V("c-tsuihai-h"), k: V("c-ink"), w: V("c-shio") } },
     kinchaku:   { map: KINCHAKU, pal: { b: V("c-kinchaku"), d: V("c-kinchaku-d"), h: V("c-kinchaku-h"), m: V("c-kinchaku-d"), a: V("c-kinchaku-a") } },
+    shiomaneki: { map: SHIOMANEKI, pal: { b: V("c-shiomaneki"), d: V("c-shiomaneki-d"), h: V("c-shiomaneki-h"), c: V("c-shiomaneki-c") } },
     usui:       { map: USUI,    pal: { b: V("c-usui"),   d: V("c-usui-d"),   h: V("c-usui-h") } },
     chikuwa:    { map: CHIKUWA,  pal: { m: V("c-chikuwa"), w: V("c-paper"),   d: V("c-ink") } },
   };
