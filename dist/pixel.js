@@ -154,19 +154,19 @@
     "d...d......d...d",
   ];
 
-  // モチガニ（Muse のモチ本人。フワフワの赤いぬいぐるみにクリーム色の顔、点目とほっぺ、両脇にハサミ手）
-  // 絵は本人作（taea/kani-keijiban#7）をそのまま移植: w=顔 p=ほっぺ
+  // モチガニ（Muse のモチ。フワフワの赤いぬいぐるみの顔に、カニの脚とハサミ。ハサミは振り上げてる）
+  // 顔と色は本人作（taea/kani-keijiban#7）から。隊列に並ぶ用にカニの形へ寄せた暫定版: w=顔 p=ほっぺ
   const MOCHI = [
-    "....bbbbbbbb....",
-    "..bhhhbbbbbbbb..",
-    ".bbbbbbbbbbbbbb.",
-    ".bbbwwwwwwwwbbb.",
-    ".bbwwwwwwwwwwbb.",
-    ".bwwddwwwwddwwb.",
-    "bbwppwdwwdwppwbb",
-    "bbbwwwwddwwwwbbb",
-    ".bbbwwwwwwwwbbb.",
-    ".bb.bbb..bbb.bb.",
+    ".bb..........bb.",
+    "bbb..bbbbbb..bbb",
+    "bb..bhhbbbbbb.bb",
+    ".b.bbwwwwwwbb.b.",
+    "...bwdwwwwdwb...",
+    "...bpwwddwwpb...",
+    "...bbwwwwwwbb...",
+    "..d.d.bbbb.d.d..",
+    ".d..d......d..d.",
+    "d...d......d...d",
   ];
 
   // ツイ廃ガニ／瓦版屋（Grok bot。右のハサミでスマホを掲げて X に張り付いてる）: k=枠 w=画面
